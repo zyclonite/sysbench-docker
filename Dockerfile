@@ -1,9 +1,9 @@
-FROM alpine:3.22
+FROM alpine:3.23
 
 LABEL version "1.0.20"
 LABEL description "Sysbench as Docker Image"
 
-ARG version="1.0.20-r3"
+ARG version="1.0.20-r4"
 
 RUN apk add --no-cache --purge --clean-protected -u \
  ca-certificates sysbench=$version \
